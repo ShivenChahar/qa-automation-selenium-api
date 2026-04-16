@@ -1,0 +1,12 @@
+2026-04-16 17:27:54,776 - root - INFO - GET https://jsonplaceholder.typicode.com/users
+2026-04-16 17:27:56,290 - root - INFO - Response: 200
+2026-04-16 17:27:56,302 - root - INFO - POST https://jsonplaceholder.typicode.com/users | Data: {'name': 'test', 'job': 'qa'}
+2026-04-16 17:27:57,591 - root - INFO - Response: 201
+2026-04-16 17:27:57,599 - root - INFO - DELETE https://jsonplaceholder.typicode.com/users/1
+2026-04-16 17:27:59,231 - root - INFO - Response: 200
+2026-04-16 17:28:12,401 - root - INFO - GET https://jsonplaceholder.typicode.com/users
+2026-04-16 17:28:14,197 - root - INFO - Response: 200
+2026-04-16 17:28:14,209 - root - INFO - POST https://jsonplaceholder.typicode.com/users | Data: {'name': 'test', 'job': 'qa'}
+2026-04-16 17:28:15,717 - root - INFO - Response: 201
+2026-04-16 17:28:15,726 - root - INFO - DELETE https://jsonplaceholder.typicode.com/users/1
+2026-04-16 17:28:17,032 - root - INFO - Response: 200
